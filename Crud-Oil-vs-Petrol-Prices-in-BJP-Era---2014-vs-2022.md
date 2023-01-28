@@ -1,35 +1,4 @@
-<!DOCTYPE html>
-<html>
-<head>
-<style>
-body {background-color: powderblue;}
-h1   {color: blue;}
-p    {color: red;}
-table, thead, tbody, tr, td {
-	border:solid 1px black;
-}
-table {  
-  font-family:sans-serif;
-}
-table  th, table td {
-    padding:.25em .5em;
-    text-align:center;
-    &:nth-child(2) {
-      text-align:right;
-    }
-  }
-table td {
-    background-color:#eee;  
-	text-align:center;
-  }
-table th {
-    background-color:#009;
-    color:#fff;
-  }
-</style>
-</head>
-<body>
-	<h1>In BJP Era How much Petrol Rate is increased???</h1>
+<h1>In BJP Era How much Petrol Rate is increased???</h1>
 	<table>
 		<thead><tr><td>year</td><td>crude oil rate in dollars</td><td>crud oil rate in Rupees</td><td>petrol rate in Rupees</td><td>petrol rate in Dollars</td></tr>
 		</thead>
@@ -39,5 +8,3 @@ table th {
 		<tr><td></td><td></td><td>23.8% Increase</td><td>64.3% Increase</td><td>19.5% Increase</td></tr>
 		</tbody>
 	</table>
-</body>
-</html>
